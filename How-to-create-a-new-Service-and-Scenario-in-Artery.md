@@ -2,7 +2,7 @@
 
 1. Create and edit Service in `src/artery/application/` (preferably as a new folder)
    1. Service files (Your_Service.cc and Your_Service.h)
-   2. Message Files (Your_Message.cc and Your_Message.h)
+   2. Message Files (Your_Message.cc and Your_Message.h, c.f. [OMNet++ documentation](https://doc.omnetpp.org/omnetpp/manual/#cha:msg-def)
    3. CMakeLists.txt
 2. Create and edit Your_Service.ned file for Service in `src/artery/application`
 3. Edit CMakeLists.txt in `src/artery/` and add your Service folder
@@ -19,7 +19,7 @@
 ## Create new Scenario
 
 1. Create new Scenario folder (name the folder with your scenario name) in `scenario/`
-2. Create and edit necessary files for Sumo
+2. Create and edit necessary files for Sumo (c.f. [SUMO documentation](https://sumo.dlr.de/docs/SUMO_at_a_Glance.html))
    1. Sumo config (Your_Scenario.sumocfg)
    2. Network file (Your_Scenario.net.xml)
    3. Routing file (Your_Scenario.rou.xml)
