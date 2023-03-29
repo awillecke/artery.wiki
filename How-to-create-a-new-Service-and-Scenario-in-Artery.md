@@ -21,9 +21,9 @@
 
 1. Create new Scenario folder (name the folder with your scenario name) in `scenario/`
 2. Create and edit necessary files for Sumo (c.f. [SUMO documentation](https://sumo.dlr.de/docs/SUMO_at_a_Glance.html))
-   1. Sumo config (`Your_Scenario.sumocfg`)
-   2. Network file (`Your_Scenario.net.xml`)
-   3. Routing file (`Your_Scenario.rou.xml`)
+   1. Sumo config: `Your_Scenario.sumocfg`
+   2. Network file: `Your_Scenario.net.xml`
+   3. Routing file: `Your_Scenario.rou.xml`
 3. Create and edit necessary files for Artery 
    1. CMakeLists.txt (necessary line: `add_opp_run(your_scenario CONFIG omnetpp.ini)`)
    2. omnetpp.ini (have a look at `scenarios/artery/omnetpp.ini` as is showcases many of Artery's features)
